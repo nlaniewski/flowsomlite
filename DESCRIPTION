@@ -1,6 +1,6 @@
 Package: flowsomlite
 Title: Self-Organizing Map of Cytometry Data Using FlowSOM -- Light Weight
-Version: 0.0.0.9000
+Version: 1.0.0
 Authors@R: c(
     person("Nathan", "Laniewski", email = "nathan_laniewski@urmc.rochester.edu", role = c("cre", "com")))
 Description: A light weight (dependency-free) version of the original FlowSOM -- the essential C code algorithms.
@@ -11,3 +11,5 @@ RoxygenNote: 7.3.3
 Depends: 
     R (>= 3.5)
 LazyData: true
+URL: https://github.com/nlaniewski/flowsomlite
+BugReports: https://github.com/nlaniewski/flowsomlite/issues
